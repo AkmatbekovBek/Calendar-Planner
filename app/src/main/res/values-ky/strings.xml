@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Пландаштыргыч</string>
+    <string name="today">Бүгүн</string>
+    <string name="calendar">Календарь</string>
+    <string name="tasks">Тапшырмалар</string>
+    <string name="settings">Жөндөөлөр</string>
+    <string name="new_event">Жаңы окуя</string>
+    <string name="add_event">Окуя кошуу</string>
+    <string name="save">Сактоо</string>
+    <string name="add_title">Аталышын кошуу</string>
+    <string name="all_day">Күн бою</string>
+    <string name="starts">Башталышы</string>
+    <string name="ends">Аягы</string>
+    <string name="add_location">Жайгашкан жерди кошуу</string>
+    <string name="add_description">Сыпаттама кошуу</string>
+    <string name="category">Категория</string>
+    <string name="reminder">Эстеткич</string>
+    <string name="repeat">Кайталоо</string>
+    <string name="time_format">Убакыт форматы</string>
+    <string name="first_day_of_week">Аптанын биринчи күнү</string>
+    <string name="allow_notifications">Эскертмелерге уруксат берүү</string>
+    <string name="app_theme">Колдонмонун темасы</string>
+    <string name="dark_mode">Караңгы тема</string>
+    <string name="search_by_title_or_description">Аталышы же сыпаттамасы боюнча издөө</string>
+    <string name="next_event">КИЙИНКИ ОКУЯ</string>
+    <string name="coming_up">АЛДАГЫ</string>
+    <string name="no_events_for_today">Бүгүн окуялар жок</string>
+    <string name="tap_the_plus_button">Жаңы окуя кошуу үчүн + баскычын басыңыз.</string>
+    <string name="no_events_found">Окуялар табылган жок</string>
+    <string name="try_a_different_search_query">Башка издөө сурамын байкап көрүңүз же жаңы окуя кошуңуз.</string>
+    <string name="end_time_error">Аяктоо убактысы баштоо убактысынан эрте боло албайт</string>
+    <string name="preferences">ЖӨНДӨӨЛӨР</string>
+    <string name="language">Тил</string>
+    <string name="notifications">ЭСКЕРТМЕЛЕР</string>
+    <string name="appearance">КӨРҮНҮШ</string>
+</resources>

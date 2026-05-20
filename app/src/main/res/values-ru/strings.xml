@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Планировщик</string>
+    <string name="today">Сегодня</string>
+    <string name="calendar">Календарь</string>
+    <string name="tasks">Задачи</string>
+    <string name="settings">Настройки</string>
+    <string name="new_event">Новое событие</string>
+    <string name="add_event">Добавить событие</string>
+    <string name="save">Сохранить</string>
+    <string name="add_title">Добавить название</string>
+    <string name="all_day">Весь день</string>
+    <string name="starts">Начало</string>
+    <string name="ends">Конец</string>
+    <string name="add_location">Добавить место</string>
+    <string name="add_description">Добавить описание</string>
+    <string name="category">Категория</string>
+    <string name="reminder">Напоминание</string>
+    <string name="repeat">Повтор</string>
+    <string name="time_format">Формат времени</string>
+    <string name="first_day_of_week">Первый день недели</string>
+    <string name="allow_notifications">Разрешить уведомления</string>
+    <string name="app_theme">Тема приложения</string>
+    <string name="dark_mode">Темная тема</string>
+    <string name="search_by_title_or_description">Поиск по названию или описанию</string>
+    <string name="next_event">СЛЕДУЮЩЕЕ СОБЫТИЕ</string>
+    <string name="coming_up">ПРЕДСТОЯЩИЕ</string>
+    <string name="no_events_for_today">На сегодня событий нет</string>
+    <string name="tap_the_plus_button">Нажмите +, чтобы добавить новое событие.</string>
+    <string name="no_events_found">Событий не найдено</string>
+    <string name="try_a_different_search_query">Попробуйте другой поисковый запрос или добавьте новое событие.</string>
+    <string name="end_time_error">Время окончания не может быть раньше времени начала</string>
+    <string name="preferences">НАСТРОЙКИ</string>
+    <string name="language">Язык</string>
+    <string name="notifications">УВЕДОМЛЕНИЯ</string>
+    <string name="appearance">ВНЕШНИЙ ВИД</string>
+</resources>
